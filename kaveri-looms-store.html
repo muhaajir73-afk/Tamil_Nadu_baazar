@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tamil Nadu Bazaar – Online Store</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Instrument+Sans:wght@400;500;600&display=swap">
+<style>
+:root{--bg:#F2F3F8;--sf:#fff;--ink:#141A3A;--mut:#5B6280;--ln:#D9DCEA;--ind:#1F2A5C;--tur:#E0A526;--red:#B5412F;--ok:#2F7D5B;--on:#fff;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0E1226;--sf:#171C38;--ink:#ECEEF8;--mut:#9AA1C4;--ln:#2A3158;--ind:#8FA3E0;--tur:#E8B53C;--red:#E1705D;--ok:#58B98D;--on:#0E1226;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0E1226;--sf:#171C38;--ink:#ECEEF8;--mut:#9AA1C4;--ln:#2A3158;--ind:#8FA3E0;--tur:#E8B53C;--red:#E1705D;--ok:#58B98D;--on:#0E1226;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 'Instrument Sans',system-ui,sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--sf);z-index:30}
+h1,h2,h3,.brand{font-family:'Bricolage Grotesque','Instrument Sans',sans-serif;line-height:1.1;margin:0 0 .5em}
+h1{font-size:clamp(2rem,5vw,3.4rem);font-weight:800}h2{font-size:1.6rem}h3{font-size:1.1rem}
+a{color:inherit}.mut{color:var(--mut)}.wrap{max-width:1120px;margin:0 auto;padding:24px 16px}
+.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--sf);border-bottom:1px solid var(--ln);display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;padding:10px 16px}
+.brand{font-size:1.35rem;font-weight:800;text-decoration:none;color:var(--ind)}nav,.acts{display:flex;gap:14px;flex-wrap:wrap}nav a,.acts a{text-decoration:none;font-weight:500}.acts{margin-left:auto}
+nav a:hover,.acts a:hover{text-decoration:underline}
+input,select,textarea,button{font:inherit;color:inherit}
+input,select,textarea{background:var(--bg);border:1px solid var(--ln);border-radius:6px;padding:9px 10px;width:100%}
+.srch{max-width:240px}label{display:block;font-weight:500;font-size:.9rem;margin-bottom:12px}label input,label select,label textarea{margin-top:4px;font-weight:400}
+.chk{display:flex;gap:8px;align-items:center}.chk input{width:auto;margin:0}
+:focus-visible{outline:3px solid var(--tur);outline-offset:2px}
+.btn{background:var(--ind);color:var(--on);border:0;border-radius:6px;padding:10px 18px;font-weight:600;cursor:pointer}.btn:hover{filter:brightness(1.12)}.btn:disabled{opacity:.5;cursor:wait}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--ln)}.btn.sm{padding:5px 10px;font-size:.85rem}.btn.red{background:var(--red);color:#fff}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}.between{justify-content:space-between}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:28px;align-items:center;max-width:1120px;margin:0 auto;padding:40px 16px}
+.hero p{max-width:46ch;font-size:1.1rem}.loom{display:grid;gap:8px}.loom div{height:110px;border-radius:6px;overflow:hidden}.sw{overflow:hidden}.sw svg,.sw img,.loom svg{width:100%;height:100%;display:block}.sw img{object-fit:cover}
+.offers{display:flex;gap:12px;flex-wrap:wrap}.offer{background:var(--tur);color:#141A3A;border-radius:6px;padding:10px 14px;font-weight:600}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:16px}
+.card{background:var(--sf);border:1px solid var(--ln);border-radius:8px;overflow:hidden;display:flex;flex-direction:column}
+.card .sw{height:150px;cursor:pointer}.card .in{padding:12px;display:flex;flex-direction:column;gap:6px;flex:1}.card .in a{font-weight:600;text-decoration:none}
+.price b{font-size:1.1rem}.price s{color:var(--mut);margin-left:6px;font-size:.9rem}.off{color:var(--ok);font-weight:600;font-size:.85rem;margin-left:6px}
+.low{color:var(--red);font-size:.85rem;font-weight:500}.okk{color:var(--ok);font-size:.85rem;font-weight:500}
+.cats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px}.cat{position:relative;overflow:hidden;min-height:110px;border-radius:14px!important;box-shadow:0 4px 14px rgba(0,0,0,.18)}.cat i{position:absolute;right:10px;bottom:4px;font-size:2.8rem;font-style:normal;transition:transform .2s}.cat:hover i{transform:scale(1.15) rotate(-6deg)}.cat{border-radius:8px;padding:34px 14px;color:#fff;font-family:'Bricolage Grotesque',sans-serif;font-size:1.2rem;font-weight:700;cursor:pointer;border:0;text-align:left;text-shadow:0 1px 6px rgba(0,0,0,.5)}
+.shop{display:grid;grid-template-columns:230px 1fr;gap:24px}.flt{background:var(--sf);border:1px solid var(--ln);border-radius:8px;padding:16px;align-self:start}
+.pd{display:grid;grid-template-columns:1fr 1fr;gap:28px}.pd .sw{height:380px;border-radius:8px}
+.box{background:var(--sf);border:1px solid var(--ln);border-radius:8px;padding:16px;margin-bottom:14px}
+.line{display:grid;grid-template-columns:70px 1fr auto;gap:12px;align-items:center;padding:10px 0;border-bottom:1px solid var(--ln)}.line .sw{height:60px;border-radius:4px}
+.q{display:inline-flex;align-items:center;gap:6px}.q button{width:28px;height:28px;border-radius:6px;border:1px solid var(--ln);background:var(--bg);cursor:pointer}
+.two{display:grid;grid-template-columns:1.5fr 1fr;gap:20px}.tot div{display:flex;justify-content:space-between;padding:3px 0}.tot .g{font-weight:700;font-size:1.15rem;border-top:1px solid var(--ln);margin-top:6px;padding-top:8px}
+.steps{display:flex;gap:8px;margin-bottom:16px}.steps span{flex:1;padding:8px;border-bottom:3px solid var(--ln);color:var(--mut);font-weight:500}.steps .on{border-color:var(--tur);color:var(--ink)}
+.err{color:var(--red);font-size:.88rem;min-height:1.2em;margin:4px 0}.badge{display:inline-block;padding:2px 9px;border-radius:99px;font-size:.8rem;font-weight:600;background:var(--ln)}
+.b-Delivered{background:var(--ok);color:#fff}.b-Cancelled,.b-Refunded{background:var(--red);color:#fff}.b-Shipped,.b-Processing{background:var(--tur);color:#141A3A}
+.tw{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:.92rem}th,td{text-align:left;padding:8px;border-bottom:1px solid var(--ln);vertical-align:middle}td input,td select{padding:5px 6px;min-width:64px}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:16px}.tabs button{border:1px solid var(--ln);background:var(--sf);border-radius:6px;padding:8px 14px;cursor:pointer;font-weight:500}.tabs .on{background:var(--ind);color:var(--on);border-color:var(--ind)}
+.kpi{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin-bottom:16px}.kpi .box{margin:0}.kpi b{font-size:1.5rem;font-family:'Bricolage Grotesque',sans-serif;display:block}
+.bars{display:flex;gap:8px;align-items:flex-end;height:170px}.bars div{flex:1;height:100%;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;font-size:.72rem}.bars i{display:block;width:100%;background:var(--ind);border-radius:4px 4px 0 0;min-height:2px}
+.ov{position:fixed;inset:0;background:rgba(10,12,30,.6);z-index:50;display:grid;place-items:center;padding:16px}.md{background:var(--sf);border-radius:10px;padding:20px;width:100%;max-width:520px;max-height:88vh;overflow:auto}
+#toast{position:fixed;bottom:calc(16px + env(safe-area-inset-bottom,0px));left:50%;transform:translateX(-50%);z-index:60;display:grid;gap:8px}#toast div{background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:6px;font-weight:500}#toast .e{background:var(--red);color:#fff}
+footer{border-top:1px solid var(--ln);background:var(--sf);margin-top:40px;padding:24px 16px}footer .in{max-width:1120px;margin:0 auto;display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}footer nav a{font-weight:400}
+details{border-bottom:1px solid var(--ln);padding:10px 0}summary{cursor:pointer;font-weight:600}
+@media(max-width:760px){.hero,.pd,.shop,.two{grid-template-columns:1fr}.pd .sw{height:240px}.srch{max-width:none;flex:1 1 100%;order:5}}
+@media(prefers-reduced-motion:no-preference){.btn{transition:filter .15s}}
+</style></head><body>
+<div id="hdr"></div><main id="app"></main><footer id="ftr"></footer><div id="modal"></div><div id="toast"></div>
+<script>
+/* ===== Storage (localStorage with in-memory fallback) ===== */
+const $=s=>document.querySelector(s),mem={};
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const st={get(k,d){try{const v=localStorage.getItem(k);if(v)return JSON.parse(v)}catch(e){}return k in mem?mem[k]:d},set(k,v){mem[k]=v;try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+const money=n=>'₹'+Math.round(n).toLocaleString('en-IN'),dt=t=>new Date(t).toLocaleDateString('en-IN',{day:'numeric',month:'short',year:'numeric'});
+const h=s=>{let x=5381;for(const c of s)x=((x<<5)+x+c.charCodeAt(0))|0;return x.toString(36)},pwh=(e,p)=>h(e.toLowerCase()+'|'+p);
+function seed(){const P=(id,name,cat,brand,price,mrp,stock,c1,c2,desc,f,ico)=>({id,name,cat,brand,price,mrp,stock,sold:id*7%23+3,created:1700000000000+id*777600000,c1,c2,desc,featured:!!f,ico});
+const M=[
+['Apple','Apple iPhone 18 Pro Max',[['256GB',179900],['512GB',204900],['1TB',254900],['2TB',329900]],'6.9-inch display, A20 Pro chip, 48MP variable-aperture camera and Apple’s longest iPhone battery life.',1],
+['Apple','Apple iPhone 18 Pro',[['256GB',164900],['512GB',189900],['1TB',239900],['2TB',314900]],'6.3-inch display, A20 Pro chip and a 48MP Pro Fusion camera system.'],
+['Apple','Apple iPhone Duo',[['256GB',299900],['512GB',324900],['1TB',374900],['2TB',449900]],'Apple’s first foldable, with a 7.6-inch inner and 5.4-inch outer display.',0,'fold'],
+['Apple','Apple iPhone Air',[['256GB',149900]],'Ultra-thin titanium iPhone with a 6.5-inch display.'],
+['Apple','Apple iPhone 17',[['256GB',99900],['512GB',124900]],'6.3-inch 120Hz ProMotion display with the A19 chip.'],
+['Samsung','Samsung Galaxy S26 Ultra',[['12GB+256GB',139999],['12GB+512GB',159999],['16GB+1TB',189999]],'6.9-inch QHD+ display with a built-in Privacy Display, Snapdragon 8 Elite Gen 5 and a 200MP camera.',1],
+['Samsung','Samsung Galaxy S26+',[['12GB+256GB',119999],['12GB+512GB',139999]],'6.7-inch QHD+ 120Hz display and a 4,900mAh battery.'],
+['Samsung','Samsung Galaxy S26',[['12GB+256GB',87999],['12GB+512GB',107999]],'Compact 6.3-inch flagship with a 50MP main camera and 4,300mAh battery.'],
+['Samsung','Samsung Galaxy Z Fold 8 Ultra',[['12GB+256GB',199999],['12GB+512GB',219999],['16GB+1TB',259999]],'Samsung’s first Ultra foldable, powered by Snapdragon 8 Elite Gen 5.',0,'fold'],
+['Samsung','Samsung Galaxy Z Fold 8',[['12GB+256GB',179999],['12GB+512GB',199999],['16GB+1TB',239999]],'Book-style foldable with Snapdragon 8 Elite Gen 5 and up to 1TB storage.',0,'fold'],
+['Samsung','Samsung Galaxy Z Flip 8',[['12GB+256GB',124999],['12GB+512GB',144999]],'Pocketable flip foldable with a cover screen.',0,'flip'],
+['vivo','vivo X300 Ultra',[['',159999]],'Flagship camera phone from vivo.'],
+['vivo','vivo X300 Pro',[['16GB+512GB',109999]],'Premium flagship with OriginOS 6, IP68/IP69 rating and an ultrasonic in-display fingerprint sensor.'],
+['vivo','vivo X300 FE',[['12GB+256GB',86999],['12GB+512GB',96999]],'Fan-edition flagship with a premium camera setup.'],
+['vivo','vivo V80 5G',[['',58999]],'Camera-focused V-series phone with a 144Hz display.'],
+['vivo','vivo V70 5G',[['',53999]],'Slim, camera-focused V-series phone.'],
+['vivo','vivo V70 FE 5G',[['12GB+256GB',42400]],'Stylish V-series phone with a 50MP camera.'],
+['vivo','vivo T5 Pro 5G',[['8GB+256GB',36999],['12GB+256GB',39999]],'9,020mAh battery and a 144Hz OLED display.'],
+['vivo','vivo T5 5G',[['8GB+256GB',25990]],'6.83-inch 144Hz display, 7,050mAh battery and 44W charging.'],
+['vivo','vivo T5x 5G',[['',22499]],'Value 5G phone with a big battery.'],
+['vivo','vivo Y31 5G',[['6GB+256GB',26999]],'Everyday 5G phone with a large battery.'],
+['vivo','vivo Y21 5G',[['6GB+128GB',21999]],'Reliable 5G phone for daily use.'],
+['vivo','vivo Y05',[['',14999]],'Budget phone for calls, video and social apps.'],
+['OPPO','OPPO Find X9 Ultra',[['',169999]],'Camera-first flagship with Snapdragon 8 Elite Gen 5.'],
+['OPPO','OPPO Find X9 Pro',[['',109999]],'Flagship with a 7,500mAh battery and a pro camera system.'],
+['OPPO','OPPO Find X9s',[['',79999]],'Balanced premium phone from the Find X9 family.'],
+['OPPO','OPPO Find X9',[['12GB+256GB',74999]],'Dimensity 9500 flagship with a 12GB RAM.'],
+['OPPO','OPPO Reno 16',[['',61999]],'Latest Reno-series phone for portraits and video.'],
+['OPPO','OPPO Reno 16c',[['',46999]],'Latest Reno-series phone at a lower price.'],
+['OPPO','OPPO Reno 15 Pro 5G',[['',67999]],'Reno 15 series with a 3.5x telephoto camera and 80W charging.'],
+['OPPO','OPPO Reno 15 Pro Mini',[['256GB',59999],['12GB+512GB',64999]],'Compact 6.32-inch phone with a 3.5x telephoto camera.'],
+['OPPO','OPPO Reno 15 5G',[['8GB+256GB',47999],['12GB+256GB',50999]],'Snapdragon 7 Gen 4, 200MP main camera and a 120Hz AMOLED display.'],
+['OPPO','OPPO K14',[['',19949]],'Value 5G phone with a 6.75-inch display.'],
+['OPPO','OPPO K13 Turbo Pro',[['12GB+256GB',33999]],'Performance-focused K-series phone.'],
+['OPPO','OPPO K13',[['8GB+256GB',24999]],'AMOLED display and a dual rear camera.'],
+['OPPO','OPPO F31 Pro+ 5G',[['',30990]],'Durable F-series phone with a bright display.'],
+['OPPO','OPPO A6c',[['',13999]],'Entry-level phone for everyday use.'],
+['Nothing','Nothing Phone (3)',[['12GB+256GB',79999],['16GB+512GB',89999]],'Snapdragon 8s Gen 4, 6.67-inch display, 5,500mAh battery and a Glyph Matrix back.',1],
+['Nothing','Nothing Phone (4a) Pro',[['',39999]],'Snapdragon 7s Gen 4, 6.78-inch display and a 5,400mAh battery.'],
+['Nothing','Nothing Phone (4a)',[['',31999]],'Snapdragon 7s Gen 4, 6.78-inch display and a 50MP camera.'],
+['Nothing','Nothing Phone (4b)',[['8GB+256GB',25999]],'Snapdragon 6 Gen 4 with 8GB RAM and 256GB storage.'],
+['Nothing','Nothing Phone (3a) Pro',[['8GB+256GB',29999]],'Snapdragon 7s Gen 3, 50MP periscope camera and 50W charging.'],
+['Nothing','Nothing Phone (3a)',[['8GB+128GB',24999],['8GB+256GB',26999]],'Snapdragon 7s Gen 3, 6.77-inch AMOLED and a 5,000mAh battery.'],
+['Nothing','Nothing Phone (3a) Lite',[['8GB+256GB',21999]],'Dimensity 7300 Pro with a 5,000mAh battery.'],
+['Nothing','CMF Phone 2 Pro',[['8GB+256GB',21999]],'Dimensity 7300 Pro, 6.77-inch AMOLED and a 50MP camera.'],
+['realme','realme GT 8 Pro',[['12GB+256GB',72999],['16GB+512GB',78999]],'Snapdragon 8 Elite Gen 5, 6.79-inch 2K 144Hz display, 200MP telephoto and 7,000mAh battery.'],
+['realme','realme GT 8 Pro Dream Edition',[['16GB+512GB',79999]],'Special design edition of the GT 8 Pro.'],
+['realme','realme GT 7',[['12GB+256GB',42999],['12GB+512GB',49999]],'Flagship-class GT phone with fast charging.'],
+['realme','realme 16 5G',[['',31999]],'Mid-range number-series phone with a big battery.'],
+['realme','realme 15 Pro 5G',[['',37999]],'Camera-focused Pro-series phone.'],
+['realme','realme P4 Power 5G',[['8GB+256GB',33999],['12GB+256GB',37999]],'Huge battery of around 10,000mAh with 80W charging.'],
+['realme','realme P4 Pro 5G',[['8GB+256GB',24999]],'Performance-focused P-series phone.'],
+['realme','realme P4 5G',[['8GB+128GB',18499]],'Value 5G phone with a smooth display.'],
+['realme','realme P4R 5G',[['4GB+128GB',18999]],'Budget 5G phone released in June 2026.'],
+['realme','realme Narzo 100x 5G',[['6GB+128GB',21999],['6GB+256GB',23999]],'Narzo-series 5G phone with a long-lasting battery.'],
+['realme','realme C100x',[['',15499]],'Affordable everyday phone.'],
+['realme','realme C83 5G',[['',16499]],'Entry-level 5G phone.'],
+['Redmi','Redmi Note 15 Pro+ 5G',[['8GB+256GB',38490],['12GB+256GB',41999],['12GB+512GB',44999]],'200MP camera, Snapdragon 7s Gen 4, 6,500mAh battery and 100W charging.',1],
+['Redmi','Redmi Note 15 Pro 5G',[['8GB+128GB',31999],['8GB+256GB',32990]],'200MP camera, Dimensity 7400 Ultra and a 6.83-inch AMOLED display.'],
+['Redmi','Redmi Note 15 5G',[['8GB+128GB',24999],['8GB+256GB',28999]],'120Hz display and 5G speeds for everyday use.'],
+['Redmi','Redmi Note 15 SE 5G',[['8GB+128GB',24999],['8GB+256GB',27999]],'Special-edition Note 15 with 5G.'],
+['Redmi','Redmi 15C 5G',[['4GB+128GB',16999],['8GB+128GB',22499]],'Budget 5G phone with a large display.'],
+['Redmi','Redmi A7 Pro 5G',[['4GB+128GB',13999]],'Entry 5G phone from the A series.'],
+['Redmi','Redmi A5',[['4GB+128GB',9999]],'Basic phone for calls, video and messaging.']];
+const BC={Apple:['#2B2D42','#C9CCD6'],Samsung:['#1F2A5C','#8FA3E0'],vivo:['#3B5BDB','#B8C7FF'],OPPO:['#2F7D5B','#BFE3D0'],Nothing:['#141A3A','#D71920'],realme:['#B8860B','#F7E3A1'],Redmi:['#B5412F','#E8A598']};
+let n=101;const mobs=[];M.forEach(([br,nm,vs,d,f,a])=>vs.forEach(([l,pz],i)=>{const p=P(n,nm+(l?' ('+l+')':''),'Mobiles',br,pz,pz,5+n*7%21,BC[br][0],BC[br][1],d,f&&i===0?1:0,'');if(a)p.art=a;mobs.push(p);n++}));
+return{ver:4,cats:['Mobiles','Laptops','Chargers & Cables','Audio & Wearables','Computer Accessories','Bags','Footwear','Bottles','Clothing','Home'],
+products:[...mobs,
+P(4,'Volt Book 14 (i5, 16GB, 512GB)','Laptops','Volt',52990,62990,8,'#33518F','#C3D2F0','Slim 14-inch laptop with a 512GB SSD and a full-day battery.',1,'💻'),
+P(5,'Volt Air 13 (Ryzen 5, 8GB)','Laptops','Volt',38990,44990,12,'#5A4631','#BBA37E','Lightweight 13-inch laptop for study and office work.',0,'💻'),
+P(6,'Terra Gamer 15 (RTX, 16GB)','Laptops','Terra',74990,84990,4,'#141A3A','#B5412F','15-inch 144Hz laptop with a dedicated RTX graphics card.',0,'💻'),
+P(7,'65W GaN Fast Charger','Chargers & Cables','Nova',1799,2499,50,'#E0A526','#F7E3A1','Charges a phone and a laptop at the same time over two USB-C ports.',0,'🔌'),
+P(8,'Braided USB-C Cable (1m)','Chargers & Cables','Arc',349,599,120,'#B5412F','#E8A598','Tough braided cable rated for 100W charging.',0,'🔌'),
+P(9,'20000mAh Power Bank','Chargers & Cables','Volt',1799,2299,35,'#2F7D5B','#BFE3D0','Charges most phones four times and has an 22.5W fast output.',0,'🔋'),
+P(10,'True Wireless Earbuds','Audio & Wearables','Nova',2499,3999,40,'#6B2D5C','#D7A3C8','Noise cancelling earbuds with 30 hours of battery in the case.',1,'🎧'),
+P(11,'Fitness Smartwatch','Audio & Wearables','Arc',2999,4499,18,'#141A3A','#8FA3E0','1.8-inch display, heart-rate tracking and 7-day battery.',0,'⌚'),
+P(12,'Wireless Mouse','Computer Accessories','Volt',699,999,45,'#5B6280','#D9DCEA','Quiet-click mouse with a rechargeable battery.',0,'🖱️'),
+P(13,'Mechanical Keyboard','Computer Accessories','Terra',2999,3999,14,'#33518F','#E8B53C','Hot-swappable switches and white backlighting.',0,'⌨️'),
+P(14,'Urban 25L Laptop Backpack','Bags','Strider',1499,2199,30,'#1F2A5C','#8FA3E0','Water-resistant backpack with a padded 15.6-inch laptop sleeve.',1,'🎒'),
+P(15,'Weekender Duffel Bag','Bags','Strider',1899,2599,15,'#5A4631','#BBA37E','40L duffel with a shoe compartment and a shoulder strap.',0,'🧳'),
+P(16,'Canvas Sling Bag','Bags','Strider',799,999,3,'#3E5C2F','#C9DDB4','Compact sling for a phone, wallet and earbuds.',0,'👜'),
+P(17,'Strider Running Shoes','Footwear','Strider',2999,4299,22,'#B5412F','#F7E3A1','Cushioned, breathable running shoes with a grippy outsole.',1,'👟'),
+P(18,'Court Classic Sneakers','Footwear','Strider',2199,2999,18,'#141A3A','#ECEEF8','Clean white-sole sneakers for everyday wear.',0,'👟'),
+P(19,'Cloud Comfort Slippers','Footwear','Aqua',499,799,80,'#33518F','#C3D2F0','Soft, lightweight slippers with a non-slip sole.',0,'🩴'),
+P(20,'Leather Formal Shoes','Footwear','Strider',2799,3499,9,'#5A4631','#E3CFA3','Genuine leather lace-ups with a cushioned insole.',0,'👞'),
+P(21,'Steel Insulated Bottle (750ml)','Bottles','Aqua',899,1299,70,'#2F7D5B','#BFE3D0','Keeps drinks cold for 24 hours and hot for 12.',1,'💧'),
+P(22,'Sports Sipper (1L)','Bottles','Aqua',399,599,90,'#33518F','#C3D2F0','Leak-proof BPA-free bottle with a flip straw.',0,'💧'),
+P(23,'Glass Bottle with Sleeve (500ml)','Bottles','Aqua',549,749,0,'#6B2D5C','#D7A3C8','Borosilicate glass bottle in a silicone sleeve.',0,'💧'),
+P(24,'Cotton Crew T-Shirt','Clothing','TN Basics',599,899,100,'#7A1F3D','#E8A598','240 GSM combed cotton, pre-shrunk and regular fit.',0,'👕'),
+P(25,'Slim Fit Jeans','Clothing','TN Basics',1599,2199,25,'#1F2A5C','#8FA3E0','Stretch denim with a mid rise.',0,'👖'),
+P(26,'LED Desk Lamp','Home','Volt',899,1299,28,'#E0A526','#F7E3A1','Three colour temperatures and a USB charging port.',0,'💡')],
+users:[{id:1,name:'Store Admin',email:'admin@tnbazaar.test',pw:pwh('admin@tnbazaar.test','Admin@123'),role:'admin',addrs:[],notes:[],joined:Date.now(),blocked:false}],
+orders:[],reviews:[{pid:101,uid:0,name:'Meena R.',rating:5,text:'Beautiful colour and very soft after one wash.',date:1730000000000},{pid:5,uid:0,name:'Arun K.',rating:4,text:'Fits well and the fabric breathes. Sleeves run a little long.',date:1731000000000}],
+coupons:[{code:'WELCOME10',type:'pct',val:10,min:0,on:true,used:0},{code:'FLAT200',type:'flat',val:200,min:1500,on:true,used:0}],msgs:[],seq:{p:300,o:1000,u:2}}}
+let db=st.get('kl_db',null);if(!db||db.ver!==4){db=seed();save()}
+function save(){st.set('kl_db',db)}
+const me=()=>{const id=st.get('kl_sess',null);return db.users.find(u=>u.id===id&&!u.blocked)||null},pr=id=>db.products.find(p=>p.id===+id);
+const cart=()=>st.get('kl_cart',{}),wish=()=>st.get('kl_wish',[]);
+const ui={q:'',cat:'',brand:'',min:'',max:'',sort:'pop',inS:false,auth:'login',tab:'ov',co:null,rc:null};
+/* ===== UI helpers ===== */
+function toast(m,e){const d=document.createElement('div');d.textContent=m;if(e)d.className='e';$('#toast').append(d);setTimeout(()=>d.remove(),3200)}
+function modal(x){$('#modal').innerHTML=`<div class="ov" onclick="if(event.target===this)closeM()"><div class="md" role="dialog" aria-modal="true">${x}</div></div>`}
+function closeM(){$('#modal').innerHTML=''}
+let _ask;function ask(msg,fn){_ask=fn;modal(`<p>${msg}</p><div class="row"><button class="btn red" onclick="closeM();_ask()">Confirm</button><button class="btn ghost" onclick="closeM()">Cancel</button></div>`)}
+const v=id=>($('#'+id)?.value||'').trim(),go=x=>{location.hash=x};
+const pat=p=>[`repeating-linear-gradient(45deg,${p.c1} 0 10px,${p.c2} 10px 14px)`,`radial-gradient(${p.c2} 22%,transparent 24%) 0 0/22px 22px,${p.c1}`,`conic-gradient(${p.c2} 25%,${p.c1} 0 50%,${p.c2} 0 75%,${p.c1} 0) 0 0/28px 28px`][p.id%3];
+const bg=p=>`radial-gradient(circle at 50% 35%,#fff 0,${p.c2}77 100%)`;
+const ART={phone:(a,b)=>`<rect x="62" y="22" width="76" height="156" rx="14" fill="#1b1b24"/><rect x="67" y="30" width="66" height="140" rx="8" fill="${a}"/><circle cx="100" cy="38" r="3" fill="#1b1b24"/><circle cx="100" cy="100" r="22" fill="${b}" opacity=".6"/>`,
+laptop:(a,b)=>`<rect x="38" y="48" width="124" height="82" rx="6" fill="#1b1b24"/><rect x="44" y="54" width="112" height="70" rx="3" fill="${a}"/><path d="M22 136h156l-10 14H32z" fill="#9aa1c4"/><circle cx="100" cy="89" r="14" fill="${b}" opacity=".7"/>`,
+charger:(a,b)=>`<rect x="60" y="56" width="80" height="94" rx="14" fill="${a}"/><rect x="78" y="28" width="8" height="30" fill="#9aa1c4"/><rect x="114" y="28" width="8" height="30" fill="#9aa1c4"/><rect x="76" y="124" width="22" height="9" rx="4" fill="#111"/><rect x="104" y="124" width="22" height="9" rx="4" fill="#111"/><circle cx="100" cy="90" r="10" fill="${b}"/>`,
+cable:(a,b)=>`<path d="M42 150C42 60 158 140 158 60" stroke="${a}" stroke-width="8" fill="none" stroke-linecap="round"/><rect x="26" y="146" width="30" height="20" rx="4" fill="#333"/><rect x="144" y="40" width="30" height="20" rx="4" fill="#333"/><rect x="32" y="150" width="18" height="6" fill="${b}"/>`,
+bank:(a,b)=>`<rect x="56" y="30" width="88" height="140" rx="14" fill="${a}"/><rect x="72" y="48" width="56" height="10" rx="5" fill="#111"/>${[0,1,2,3].map(i=>`<rect x="${72+i*15}" y="130" width="11" height="22" rx="3" fill="${b}"/>`).join('')}`,
+buds:(a,b)=>`<rect x="50" y="94" width="100" height="70" rx="30" fill="${a}"/><path d="M50 120h100" stroke="#0004" stroke-width="2"/><circle cx="100" cy="120" r="5" fill="${b}"/><ellipse cx="78" cy="58" rx="13" ry="17" fill="#fff" stroke="#9aa1c4"/><rect x="80" y="64" width="7" height="26" rx="3" fill="#fff" stroke="#9aa1c4"/><ellipse cx="122" cy="58" rx="13" ry="17" fill="#fff" stroke="#9aa1c4"/><rect x="113" y="64" width="7" height="26" rx="3" fill="#fff" stroke="#9aa1c4"/>`,
+watch:(a,b)=>`<rect x="78" y="12" width="44" height="176" rx="12" fill="#333"/><rect x="62" y="56" width="76" height="88" rx="20" fill="#1b1b24"/><rect x="68" y="62" width="64" height="76" rx="15" fill="${a}"/><path d="M100 78v22l14 8" stroke="${b}" stroke-width="5" fill="none" stroke-linecap="round"/>`,
+mouse:(a,b)=>`<rect x="66" y="36" width="68" height="124" rx="34" fill="${a}"/><path d="M100 36v52M66 88h68" stroke="#0005" stroke-width="2"/><rect x="95" y="48" width="10" height="24" rx="5" fill="${b}"/>`,
+kb:(a,b)=>`<rect x="22" y="70" width="156" height="66" rx="8" fill="${a}"/>${[0,1,2].map(r=>[...Array(10)].map((_,c)=>`<rect x="${31+c*14}" y="${78+r*17}" width="11" height="12" rx="2" fill="${b}"/>`).join('')).join('')}`,
+pack:(a,b)=>`<rect x="56" y="42" width="88" height="126" rx="26" fill="${a}"/><path d="M84 42a16 16 0 0 1 32 0" stroke="#222" stroke-width="7" fill="none"/><rect x="70" y="102" width="60" height="44" rx="10" fill="${b}" opacity=".75"/><rect x="82" y="120" width="36" height="4" fill="#222"/>`,
+duffel:(a,b)=>`<rect x="24" y="82" width="152" height="72" rx="30" fill="${a}"/><path d="M66 84c0-36 68-36 68 0" stroke="#222" stroke-width="7" fill="none"/><rect x="24" y="112" width="152" height="9" fill="${b}"/>`,
+sling:(a,b)=>`<path d="M48 26L108 112" stroke="#222" stroke-width="8"/><rect x="60" y="96" width="96" height="68" rx="18" fill="${a}"/><rect x="60" y="96" width="96" height="24" rx="10" fill="${b}"/><circle cx="108" cy="136" r="6" fill="#222"/>`,
+shoe:(a,b)=>`<path d="M22 142V98c18 0 28-14 40-34l16 10c6 6 16 8 28 14 24 6 56 16 68 40v14z" fill="${a}"/><rect x="18" y="142" width="168" height="16" rx="8" fill="${b}"/><path d="M80 84l10 14M96 90l10 14" stroke="#fff" stroke-width="4"/>`,
+formal:(a,b)=>`<path d="M24 140V92c30 4 44-10 54-28 20 22 50 32 96 50v26z" fill="${a}"/><rect x="20" y="140" width="158" height="14" rx="5" fill="#222"/><path d="M84 76l22 14" stroke="${b}" stroke-width="4"/>`,
+slip:(a,b)=>`<ellipse cx="100" cy="152" rx="74" ry="22" fill="${b}"/><path d="M48 142c10-62 94-62 104 0z" fill="${a}"/>`,
+bottle:(a,b)=>`<rect x="82" y="14" width="36" height="24" rx="6" fill="#222"/><rect x="68" y="38" width="64" height="138" rx="22" fill="${a}"/><rect x="68" y="92" width="64" height="26" fill="${b}"/>`,
+sipper:(a,b)=>`<rect x="62" y="46" width="76" height="130" rx="16" fill="${a}"/><rect x="58" y="30" width="84" height="20" rx="8" fill="#222"/><path d="M110 30V12h18" stroke="${b}" stroke-width="6" fill="none"/><rect x="62" y="100" width="76" height="20" fill="${b}" opacity=".8"/>`,
+glass:(a,b)=>`<rect x="86" y="14" width="28" height="20" rx="4" fill="#222"/><rect x="70" y="34" width="60" height="140" rx="18" fill="${b}" opacity=".5" stroke="${a}" stroke-width="4"/><rect x="70" y="112" width="60" height="62" rx="16" fill="${a}"/>`,
+tee:(a,b)=>`<path d="M70 30l-46 26 14 30 22-10v94h80V76l22 10 14-30-46-26c-4 14-16 22-30 22s-26-8-30-22z" fill="${a}"/><circle cx="100" cy="112" r="14" fill="${b}"/>`,
+jeans:(a,b)=>`<path d="M64 26h72l10 150h-36l-10-90-10 90H54z" fill="${a}"/><path d="M64 26h72v14H64z" fill="${b}"/><path d="M100 40v46" stroke="${b}" stroke-width="2"/>`,
+lamp:(a,b)=>`<path d="M70 40l54-14 14 40-54 14z" fill="${a}"/><path d="M100 70L84 130l36 10" stroke="#555" stroke-width="6" fill="none" stroke-linejoin="round"/><ellipse cx="110" cy="166" rx="40" ry="10" fill="#333"/><circle cx="128" cy="72" r="10" fill="${b}"/>`,
+fold:(a,b)=>`<rect x="40" y="30" width="120" height="140" rx="12" fill="#1b1b24"/><rect x="45" y="36" width="52" height="128" rx="6" fill="${a}"/><rect x="103" y="36" width="52" height="128" rx="6" fill="${a}"/><circle cx="128" cy="100" r="16" fill="${b}" opacity=".6"/>`,
+flip:(a,b)=>`<rect x="62" y="22" width="76" height="68" rx="14" fill="#1b1b24"/><rect x="67" y="28" width="66" height="56" rx="8" fill="${a}"/><rect x="62" y="98" width="76" height="68" rx="14" fill="#1b1b24"/><rect x="67" y="104" width="66" height="56" rx="8" fill="${a}"/><circle cx="100" cy="128" r="14" fill="${b}" opacity=".6"/>`,
+box:(a,b)=>`<rect x="46" y="60" width="108" height="94" rx="8" fill="${a}"/><rect x="46" y="60" width="108" height="22" fill="${b}"/>`};
+const AK={1:'phone',2:'phone',3:'phone',4:'laptop',5:'laptop',6:'laptop',7:'charger',8:'cable',9:'bank',10:'buds',11:'watch',12:'mouse',13:'kb',14:'pack',15:'duffel',16:'sling',17:'shoe',18:'shoe',19:'slip',20:'formal',21:'bottle',22:'sipper',23:'glass',24:'tee',25:'jeans',26:'lamp'},CA={'Mobiles':'phone','Laptops':'laptop','Chargers & Cables':'charger','Audio & Wearables':'buds','Computer Accessories':'mouse','Bags':'pack','Footwear':'shoe','Bottles':'bottle','Clothing':'tee','Home':'lamp'};
+const art=p=>`<svg viewBox="0 0 200 200" aria-hidden="true"><ellipse cx="100" cy="184" rx="62" ry="7" fill="#0002"/>${(ART[p.art||AK[p.id]||CA[p.cat]]||ART.box)(p.c1,p.c2)}</svg>`;
+const sw=(p,c='')=>`<div class="sw ${c}" role="img" aria-label="${esc(p.name)}" style="background:${bg(p)}">${p.img?`<img src="${esc(p.img)}" alt="">`:art(p)}</div>`;
+let _img='';
+function readImg(inp){const fl=inp.files[0];if(!fl)return;if(!/^image\//.test(fl.type)||fl.size>8e6)return($('#fe').textContent='Choose an image under 8 MB.');
+const r=new FileReader();r.onload=()=>{const im=new Image();im.onload=()=>{const k=Math.min(1,480/Math.max(im.width,im.height)),c=document.createElement('canvas');c.width=im.width*k;c.height=im.height*k;c.getContext('2d').drawImage(im,0,0,c.width,c.height);_img=c.toDataURL('image/jpeg',.8);$('#pv').innerHTML=`<img src="${_img}" alt="" style="max-width:120px;border-radius:6px">`;$('#fe').textContent=''};im.onerror=()=>($('#fe').textContent='That image could not be read.');im.src=r.result};r.readAsDataURL(fl)}
+const stk=p=>p.stock<=0?'<span class="low">Out of stock</span>':p.stock<=5?`<span class="low">Only ${p.stock} left</span>`:'<span class="okk">In stock</span>';
+const rts=id=>db.reviews.filter(r=>r.pid===+id),avg=id=>{const r=rts(id);return r.length?(r.reduce((s,x)=>s+x.rating,0)/r.length).toFixed(1):null};
+const stars=n=>'★'.repeat(n)+'☆'.repeat(5-n);
+function hdr(){const u=me(),n=Object.values(cart()).reduce((a,b)=>a+b,0);
+$('#hdr').innerHTML=`<div class="bar"><a class="brand" href="#home">Tamil Nadu Bazaar</a><nav><a href="#shop">Shop</a><a href="#about">About</a></nav><input class="srch" id="hq" aria-label="Search products" placeholder="Search products" value="${esc(ui.q)}" onkeydown="if(event.key==='Enter'){ui.q=this.value;location.hash==='#shop'?route(1):go('shop')}"><div class="acts"><a href="#wishlist">Wishlist (${wish().length})</a><a href="#cart">Cart (${n})</a>${u?`${u.role==='admin'?'<a href="#admin">Admin</a>':''}<a href="#orders">Orders</a><a href="#" onclick="logout();return false">Log out</a>`:'<a href="#login">Log in</a>'}</div></div>`;
+$('#ftr').innerHTML=`<div class="in"><div><b class="brand">Tamil Nadu Bazaar</b><p class="mut">Phones, laptops, accessories and everyday essentials.</p></div><nav>${['about','contact','faq','privacy','terms','shipping'].map(p=>`<a href="#${p}">${PAGES[p][0]}</a>`).join('')}</nav></div>`}
+/* ===== Cart, wishlist, pricing ===== */
+function addCart(id,q=1){const p=pr(id),c=cart(),n=(c[id]||0)+q;if(p.stock<=0)return toast('This item is out of stock.',1);c[id]=Math.min(n,p.stock);st.set('kl_cart',c);hdr();toast(n>p.stock?`Only ${p.stock} available. Cart updated.`:'Added to cart.',n>p.stock)}
+function setQ(id,q){const c=cart(),p=pr(id);q=Math.max(0,Math.min(Math.floor(+q)||0,p.stock));q?c[id]=q:delete c[id];st.set('kl_cart',c);route(1)}
+function tw(id){const w=wish();st.set('kl_wish',w.includes(id)?w.filter(x=>x!==id):[...w,id]);route(1)}
+function toCart(id){addCart(id);st.set('kl_wish',wish().filter(x=>x!==id));route(1)}
+function calc(){const c=cart(),items=Object.keys(c).map(id=>{const p=pr(id);return p&&p.stock>0?{p,q:Math.min(c[id],p.stock)}:null}).filter(Boolean);
+const sub=items.reduce((s,i)=>s+i.p.price*i.q,0),cp=db.coupons.find(x=>x.code===st.get('kl_cpn',''));let disc=0,cerr='';
+if(cp){if(!cp.on)cerr='This coupon is no longer active.';else if(sub<cp.min)cerr=`Add ${money(cp.min-sub)} more to use ${cp.code}.`;else disc=Math.min(sub,cp.type==='pct'?sub*cp.val/100:cp.val)}
+const tax=(sub-disc)*.05,ship=!items.length||sub-disc>=1999?0:99;return{items,sub,disc,cp,cerr,tax,ship,total:sub-disc+tax+ship}}
+function applyCpn(){const c=v('cp').toUpperCase(),f=db.coupons.find(x=>x.code===c);if(!f)return toast('That coupon code does not exist.',1);st.set('kl_cpn',c);route(1)}
+function noCpn(){st.set('kl_cpn','');route(1)}
+const totals=c=>`<div class="tot"><div><span>Subtotal</span><span>${money(c.sub)}</span></div>${c.disc?`<div><span>Discount (${c.cp.code})</span><span>−${money(c.disc)}</span></div>`:''}<div><span>GST (5%)</span><span>${money(c.tax)}</span></div><div><span>Shipping</span><span>${c.ship?money(c.ship):'Free'}</span></div><div class="g"><span>Total</span><span>${money(c.total)}</span></div></div>`;
+const cpBox=c=>`<label>Coupon code<span class="row"><input id="cp" value="${esc(st.get('kl_cpn',''))}" placeholder="WELCOME10"><button class="btn sm" onclick="applyCpn()">Apply</button>${c.cp?'<button class="btn sm ghost" onclick="noCpn()">Remove</button>':''}</span></label><p class="err">${esc(c.cerr)}</p>`;
+/* ===== Views: storefront ===== */
+const card=p=>`<div class="card" onclick="go('product-${p.id}')">${sw(p)}<div class="in"><a href="#product-${p.id}" onclick="event.stopPropagation()">${esc(p.name)}</a><span class="mut">${esc(p.brand)}${avg(p.id)?` · ★ ${avg(p.id)}`:''}</span><span class="price"><b>${money(p.price)}</b>${p.mrp>p.price?`<s>${money(p.mrp)}</s><span class="off">${Math.round((p.mrp-p.price)/p.mrp*100)}% off</span>`:''}</span>${stk(p)}<div class="row" style="margin-top:auto" onclick="event.stopPropagation()"><button class="btn sm" ${p.stock<=0?'disabled':''} onclick="addCart(${p.id})">Add to cart</button><button class="btn sm ghost" aria-label="Toggle wishlist" onclick="tw(${p.id})">${wish().includes(p.id)?'♥ Saved':'♡ Save'}</button></div></div></div>`;
+const CG=[['#FF4D6D','#FF9E00'],['#7B2FF7','#F107A3'],['#00C2A8','#00B4FF'],['#FF6B00','#FFC300'],['#2D6CFF','#00D4FF'],['#00B84A','#B6F500'],['#FF2E63','#8E2DE2'],['#00A6FF','#2EE6A6'],['#F72585','#FF9E00'],['#3A0CA3','#4CC9F0']],CI={'Mobiles':'📱','Laptops':'💻','Chargers & Cables':'🔌','Audio & Wearables':'🎧','Computer Accessories':'🖱️','Bags':'🎒','Footwear':'👟','Bottles':'💧','Clothing':'👕','Home':'💡'};
+function vHome(){const t=[...db.products].sort((a,b)=>b.sold-a.sold).slice(0,4),cc=['#1F2A5C','#B5412F','#2F7D5B','#7A1F3D'];
+return `<section class="hero"><div><h1>Everything you use, in one place.</h1><p>Phones, laptops, chargers, bags, shoes, bottles and everyday essentials, delivered across India.</p><div class="row"><button class="btn" onclick="go('shop')">Shop the collection</button></div></div><div class="loom">${db.products.filter(p=>p.featured).slice(0,3).map(p=>`<div style="background:${bg(p)}">${art(p)}</div>`).join('')}</div></section>
+<div class="wrap"><h2>Offers</h2><div class="offers">${db.coupons.filter(c=>c.on).map(c=>`<div class="offer">${c.code}: ${c.type==='pct'?c.val+'% off':money(c.val)+' off'}${c.min?' above '+money(c.min):''}</div>`).join('')}<div class="offer">Free shipping above ₹1,999</div></div>
+<h2 style="margin-top:32px">Shop by category</h2><div class="cats">${db.cats.map((c,i)=>{const g=CG[i%CG.length];return `<button class="cat" style="background:linear-gradient(135deg,${g[0]},${g[1]})" onclick="ui.cat='${esc(c)}';go('shop')">${esc(c)}<i aria-hidden="true">${CI[c]||'📦'}</i></button>`}).join('')}</div>
+<h2 style="margin-top:32px">Featured</h2><div class="grid">${db.products.filter(p=>p.featured).map(card).join('')}</div>
+<h2 style="margin-top:32px">Trending now</h2><div class="grid">${t.map(card).join('')}</div></div>`}
+function listH(){const{q,cat,brand,min,max,sort,inS}=ui,Q=q.toLowerCase();
+const l=db.products.filter(p=>(!q||(p.name+p.brand+p.cat+p.desc).toLowerCase().includes(Q))&&(!cat||p.cat===cat)&&(!brand||p.brand===brand)&&(!min||p.price>=+min)&&(!max||p.price<=+max)&&(!inS||p.stock>0)).sort({pop:(a,b)=>b.sold-a.sold,new:(a,b)=>b.created-a.created,lo:(a,b)=>a.price-b.price,hi:(a,b)=>b.price-a.price}[sort]);
+return `<p class="mut">${l.length} product${l.length===1?'':'s'}${q?` for “${esc(q)}”`:''}</p>${l.length?`<div class="grid">${l.map(card).join('')}</div>`:'<div class="box">No products match these filters. Try clearing a filter or searching for something else.</div>'}`}
+function sf(k,x){ui[k]=x;$('#list').innerHTML=listH()}
+function resetF(){Object.assign(ui,{q:'',cat:'',brand:'',min:'',max:'',inS:false});route(1)}
+function vShop(){const br=[...new Set(db.products.map(p=>p.brand))],op=(a,c)=>a.map(x=>`<option ${c===x?'selected':''}>${esc(x)}</option>`).join('');
+return `<div class="wrap shop"><aside class="flt"><h3>Filters</h3><label>Category<select onchange="sf('cat',this.value)"><option value="">All</option>${op(db.cats,ui.cat)}</select></label><label>Brand<select onchange="sf('brand',this.value)"><option value="">All</option>${op(br,ui.brand)}</select></label><label>Price range (₹)<span class="row" style="flex-wrap:nowrap"><input type="number" min="0" placeholder="Min" value="${esc(ui.min)}" onchange="sf('min',this.value)"><input type="number" min="0" placeholder="Max" value="${esc(ui.max)}" onchange="sf('max',this.value)"></span></label><label class="chk"><input type="checkbox" ${ui.inS?'checked':''} onchange="sf('inS',this.checked)"> In stock only</label><label>Sort by<select onchange="sf('sort',this.value)">${[['pop','Popularity'],['new','Newest'],['lo','Price: low to high'],['hi','Price: high to low']].map(([k,t])=>`<option value="${k}" ${ui.sort===k?'selected':''}>${t}</option>`).join('')}</select></label><button class="btn ghost" onclick="resetF()">Clear filters</button></aside><section><h1>Shop</h1><p class="mut">Mobile prices are indicative India list prices and can change.</p><div id="list">${listH()}</div></section></div>`}
+function vProd(id){const p=pr(id);if(!p)return nf();const rv=rts(id),u=me(),mine=u&&rv.find(r=>r.uid===u.id);
+return `<div class="wrap"><div class="pd">${sw(p)}<div><span class="mut">${esc(p.cat)} · ${esc(p.brand)}</span><h1>${esc(p.name)}</h1><p class="price"><b style="font-size:1.6rem">${money(p.price)}</b>${p.mrp>p.price?`<s>${money(p.mrp)}</s><span class="off">${Math.round((p.mrp-p.price)/p.mrp*100)}% off</span>`:''}</p><p>${esc(p.desc)}</p><p>${stk(p)} ${avg(id)?`· ★ ${avg(id)} (${rv.length} review${rv.length>1?'s':''})`:'· No reviews yet'}</p>
+<div class="row"><label style="margin:0;width:90px">Quantity<input id="qty" type="number" min="1" max="${p.stock}" value="1"></label><button class="btn" ${p.stock<=0?'disabled':''} onclick="addCart(${p.id},Math.max(1,Math.floor(+$('#qty').value)||1))">Add to cart</button><button class="btn ghost" onclick="tw(${p.id})">${wish().includes(p.id)?'♥ In wishlist':'♡ Add to wishlist'}</button></div></div></div>
+<h2 style="margin-top:32px">Reviews</h2>${rv.length?rv.map(r=>`<div class="box"><b>${esc(r.name)}</b> <span style="color:var(--tur)">${stars(r.rating)}</span> <span class="mut">${dt(r.date)}</span><p style="margin:6px 0 0">${esc(r.text)}</p></div>`).join(''):'<p class="mut">Be the first to review this product.</p>'}
+<div class="box"><h3>${mine?'Update your review':'Write a review'}</h3>${u?`<label>Rating<select id="rr">${[5,4,3,2,1].map(n=>`<option value="${n}" ${mine&&mine.rating===n?'selected':''}>${n} star${n>1?'s':''}</option>`).join('')}</select></label><label>Your review<textarea id="rt" rows="3" maxlength="500">${esc(mine?.text||'')}</textarea></label><p class="err" id="re"></p><button class="btn" onclick="sendRev(${p.id})">Submit review</button>`:'<p>Please <a href="#login" onclick="st.set(\'kl_next\',\'product-'+p.id+'\')">log in</a> to write a review.</p>'}</div></div>`}
+function sendRev(id){const u=me(),t=v('rt'),r=+v('rr');if(t.length<5)return $('#re').textContent='Write at least 5 characters.';
+const x=db.reviews.find(r=>r.pid===id&&r.uid===u.id),o={pid:id,uid:u.id,name:u.name,rating:r,text:t,date:Date.now()};x?Object.assign(x,o):db.reviews.push(o);save();toast('Review saved.');route(1)}
+function vCart(){const c=calc();if(!c.items.length)return `<div class="wrap"><h1>Your cart</h1><div class="box">Your cart is empty. <a href="#shop">Browse the shop</a> to add items.</div></div>`;
+return `<div class="wrap"><h1>Your cart</h1><div class="two"><div class="box">${c.items.map(({p,q})=>`<div class="line">${sw(p)}<div><a href="#product-${p.id}"><b>${esc(p.name)}</b></a><br><span class="mut">${money(p.price)} each</span><div class="row" style="margin-top:6px"><span class="q"><button aria-label="Decrease" onclick="setQ(${p.id},${q-1})">−</button><b>${q}</b><button aria-label="Increase" onclick="setQ(${p.id},${q+1})">+</button></span><button class="btn sm ghost" onclick="tw(${p.id});setQ(${p.id},0)">Move to wishlist</button><button class="btn sm ghost" onclick="setQ(${p.id},0)">Remove</button></div></div><b>${money(p.price*q)}</b></div>`).join('')}</div><div class="box">${cpBox(c)}${totals(c)}<button class="btn" style="width:100%;margin-top:12px" onclick="startCo()">Proceed to checkout</button></div></div></div>`}
+function vWish(){const l=wish().map(pr).filter(Boolean);return `<div class="wrap"><h1>Wishlist</h1>${l.length?`<div class="grid">${l.map(p=>`<div class="card">${sw(p)}<div class="in"><a href="#product-${p.id}">${esc(p.name)}</a><b>${money(p.price)}</b>${stk(p)}<div class="row"><button class="btn sm" ${p.stock<=0?'disabled':''} onclick="toCart(${p.id})">Move to cart</button><button class="btn sm ghost" onclick="tw(${p.id})">Remove</button></div></div></div>`).join('')}</div>`:'<div class="box">Nothing saved yet. Tap “Save” on any product to keep it here.</div>'}</div>`}
+/* ===== Auth ===== */
+function vAuth(){const m=ui.auth,f=(id,l,t='text',x='')=>`<label>${l}<input id="${id}" type="${t}" ${x}></label>`;
+return `<div class="wrap" style="max-width:440px"><h1>${{login:'Log in',reg:'Create account',reset:'Reset password',reset2:'Set a new password'}[m]}</h1><div class="box">${m==='reg'?f('an','Full name','text','autocomplete="name"'):''}${m!=='reset2'?f('ae','Email','email','autocomplete="email"'):''}${m==='login'||m==='reg'?f('ap','Password','password','autocomplete="current-password"'):''}${m==='reg'?f('ap2','Confirm password','password'):''}${m==='reset2'?f('ac','Reset code from your email')+f('ap','New password','password'):''}<p class="err" id="ae2"></p>
+<button class="btn" onclick="${{login:'doLogin',reg:'doReg',reset:'doReset1',reset2:'doReset2'}[m]}()">${{login:'Log in',reg:'Create account',reset:'Send reset code',reset2:'Save password'}[m]}</button>
+<p>${m==='login'?`<a href="#login" onclick="sa('reg');return false">Create an account</a> · <a href="#login" onclick="sa('reset');return false">Forgot password?</a>`:`<a href="#login" onclick="sa('login');return false">Back to log in</a>`}</p>${m==='login'?'<p class="mut">Admin demo: admin@tnbazaar.test / Admin@123</p>':''}</div></div>`}
+const sa=m=>{ui.auth=m;route(1)},ae=m=>{$('#ae2').textContent=m;return 1},okPw=p=>p.length>=8&&/[A-Za-z]/.test(p)&&/\d/.test(p),okEm=e=>/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(e);
+function after(){const n=st.get('kl_next','home');st.set('kl_next','home');go(n)}
+function doLogin(){const e=v('ae').toLowerCase(),p=$('#ap').value,u=db.users.find(x=>x.email===e);if(!okEm(e)||!p)return ae('Enter your email and password.');
+if(!u||u.pw!==pwh(e,p))return ae('Email or password is incorrect.');if(u.blocked)return ae('This account has been blocked. Contact support.');st.set('kl_sess',u.id);toast('Welcome back, '+u.name.split(' ')[0]+'.');after()}
+function doReg(){const n=v('an'),e=v('ae').toLowerCase(),p=$('#ap').value;if(n.length<2)return ae('Enter your name.');if(!okEm(e))return ae('Enter a valid email address.');
+if(!okPw(p))return ae('Use 8+ characters with letters and numbers.');if(p!==$('#ap2').value)return ae('Passwords do not match.');if(db.users.some(x=>x.email===e))return ae('An account with this email already exists.');
+const u={id:db.seq.u++,name:n,email:e,pw:pwh(e,p),role:'customer',addrs:[],notes:[],joined:Date.now(),blocked:false};db.users.push(u);save();st.set('kl_sess',u.id);toast('Account created.');after()}
+function doReset1(){const e=v('ae').toLowerCase();if(!okEm(e))return ae('Enter a valid email address.');const u=db.users.find(x=>x.email===e);
+if(u){ui.rc={e,c:String(Math.floor(100000+Math.random()*900000))};toast('Simulated email: your reset code is '+ui.rc.c)}else ui.rc={e,c:null};ui.auth='reset2';route(1)}
+function doReset2(){const c=v('ac'),p=$('#ap').value;if(!ui.rc||!ui.rc.c||c!==ui.rc.c)return ae('That code is not valid.');if(!okPw(p))return ae('Use 8+ characters with letters and numbers.');
+db.users.find(x=>x.email===ui.rc.e).pw=pwh(ui.rc.e,p);save();ui.rc=null;ui.auth='login';toast('Password updated. Log in with the new one.');route(1)}
+function logout(){st.set('kl_sess',null);toast('Logged out.');go('home');route(1)}
+/* ===== Checkout ===== */
+function startCo(){if(!calc().items.length)return;if(!me()){st.set('kl_next','checkout');toast('Log in to check out.');return go('login')}ui.co={step:1,addr:null,pay:null};go('checkout');route()}
+function vCo(){const c=calc(),u=me();if(!c.items.length&&!(ui.co&&ui.co.done))return vCart();if(!ui.co)ui.co={step:1,addr:null,pay:null};const k=ui.co,A=k.addr||{},P=k.pay||{m:'card'};
+const hd=`<div class="steps">${['Address','Payment','Review'].map((s,i)=>`<span class="${k.step===i+1?'on':''}">${s}</span>`).join('')}</div>`;let body='';
+if(k.step===1)body=`${u.addrs.length?`<label>Saved addresses<select id="sa" onchange="fillAd()"><option value="">Enter a new address</option>${u.addrs.map((a,i)=>`<option value="${i}">${esc(a.name)}, ${esc(a.line)}, ${esc(a.city)}</option>`).join('')}</select></label>`:''}<label>Full name<input id="an" value="${esc(A.name||u.name)}"></label><label>Phone (10 digits)<input id="ph" inputmode="numeric" value="${esc(A.ph||'')}"></label><label>Address<input id="al" value="${esc(A.line||'')}"></label><div class="row"><label style="flex:1">City<input id="ac" value="${esc(A.city||'')}"></label><label style="flex:1">PIN code<input id="az" inputmode="numeric" value="${esc(A.pin||'')}"></label></div><p class="err" id="ce"></p><button class="btn" onclick="coAd()">Continue to payment</button>`;
+if(k.step===2)body=`<label>Payment method<select id="pm" onchange="ui.co.pay={m:this.value};route(1)">${[['card','Credit / debit card (test)'],['upi','UPI (test)'],['cod','Cash on delivery']].map(([a,b])=>`<option value="${a}" ${P.m===a?'selected':''}>${b}</option>`).join('')}</select></label>${P.m==='card'?`<label>Card number<input id="cn" inputmode="numeric" placeholder="4242 4242 4242 4242"></label><div class="row"><label style="flex:1">Expiry (MM/YY)<input id="ce2" placeholder="08/29"></label><label style="flex:1">CVV<input id="cv" type="password" inputmode="numeric" maxlength="3"></label></div><p class="mut">Simulated payment: no real charge is made and card numbers are never saved. A card ending in 0002 is declined for testing.</p>`:''}${P.m==='upi'?'<label>UPI ID<input id="up" placeholder="name@bank"></label>':''}${P.m==='cod'?'<p class="mut">Pay in cash when your order arrives.</p>':''}<p class="err" id="ce"></p><div class="row"><button class="btn ghost" onclick="ui.co.step=1;route(1)">Back</button><button class="btn" onclick="coPay()">Review order</button></div>`;
+if(k.step===3)body=`<div class="box"><b>Ship to</b><br>${esc(A.name)}, ${esc(A.line)}, ${esc(A.city)} ${esc(A.pin)}<br>${esc(A.ph)}<br><b>Payment:</b> ${{card:'Card ending '+esc(P.last4),upi:'UPI '+esc(P.upi),cod:'Cash on delivery'}[P.m]}</div>${c.items.map(({p,q})=>`<div class="row between"><span>${esc(p.name)} × ${q}</span><span>${money(p.price*q)}</span></div>`).join('')}${cpBox(c)}${totals(c)}<div class="row" style="margin-top:12px"><button class="btn ghost" onclick="ui.co.step=2;route(1)">Back</button><button class="btn" id="po" onclick="placeOrder()">Place order · ${money(c.total)}</button></div>`;
+return `<div class="wrap" style="max-width:640px"><h1>Checkout</h1>${hd}<div class="box">${body}</div></div>`}
+function fillAd(){const i=v('sa');if(i==='')return;const a=me().addrs[+i];$('#an').value=a.name;$('#ph').value=a.ph;$('#al').value=a.line;$('#ac').value=a.city;$('#az').value=a.pin}
+function coAd(){const a={name:v('an'),ph:v('ph'),line:v('al'),city:v('ac'),pin:v('az')},e=m=>($('#ce').textContent=m);
+if(a.name.length<2)return e('Enter the recipient name.');if(!/^[6-9]\d{9}$/.test(a.ph))return e('Enter a valid 10-digit mobile number.');if(a.line.length<5)return e('Enter the full street address.');if(a.city.length<2)return e('Enter the city.');if(!/^\d{6}$/.test(a.pin))return e('PIN code must be 6 digits.');
+const u=me();if(!u.addrs.some(x=>x.line===a.line&&x.pin===a.pin)){u.addrs.push(a);save()}ui.co.addr=a;ui.co.step=2;route(1)}
+function coPay(){const m=v('pm'),e=t=>($('#ce').textContent=t);let p={m};
+if(m==='card'){const n=v('cn').replace(/\s/g,''),x=v('ce2'),c=v('cv'),mt=x.match(/^(0[1-9]|1[0-2])\/(\d\d)$/);if(!/^\d{16}$/.test(n))return e('Card number must be 16 digits.');
+if(!mt||new Date(2000+ +mt[2],+mt[1],0,23,59)<new Date())return e('Enter a valid, unexpired date as MM/YY.');if(!/^\d{3}$/.test(c))return e('CVV must be 3 digits.');p.last4=n.slice(-4)}
+if(m==='upi'){const x=v('up');if(!/^[\w.\-]{2,}@[a-z]{2,}$/i.test(x))return e('Enter a valid UPI ID like name@bank.');p.upi=x}
+ui.co.pay=p;ui.co.step=3;route(1)}
+function placeOrder(){const c=calc(),u=me(),k=ui.co;if(c.cerr)return toast(c.cerr,1);if(k.pay.m==='card'&&k.pay.last4==='0002')return toast('Payment declined by the test bank. Try another card.',1);
+const b=$('#po');b.disabled=true;b.textContent='Processing payment…';
+setTimeout(()=>{const c2=calc();if(!c2.items.length||c2.items.some(i=>i.q>i.p.stock))return(toast('Stock changed. Review your cart.',1),go('cart'));
+c2.items.forEach(i=>{i.p.stock-=i.q;i.p.sold+=i.q});if(c2.cp&&c2.disc)c2.cp.used++;
+const o={id:'KL'+db.seq.o++,uid:u.id,items:c2.items.map(i=>({id:i.p.id,name:i.p.name,price:i.p.price,qty:i.q})),sub:c2.sub,disc:c2.disc,coupon:c2.disc?c2.cp.code:'',tax:c2.tax,ship:c2.ship,total:c2.total,addr:k.addr,pay:k.pay.m==='cod'?'Cash on delivery':k.pay.m==='upi'?'UPI':'Card ending '+k.pay.last4,status:'Placed',date:Date.now()};
+db.orders.push(o);u.notes.unshift({t:Date.now(),m:`Order ${o.id} confirmed. A confirmation email has been sent to ${u.email} (simulated).`});save();st.set('kl_cart',{});st.set('kl_cpn','');ui.co=null;toast('Order placed.');go('order-'+o.id)},900)}
+const oc=(o,x)=>`<div class="box"><div class="row between"><b>${o.id}</b><span class="badge b-${o.status}">${o.status}</span></div><p class="mut">${dt(o.date)} · ${esc(o.pay)}</p>${o.items.map(i=>`<div class="row between"><span>${esc(i.name)} × ${i.qty}</span><span>${money(i.price*i.qty)}</span></div>`).join('')}<div class="row between" style="margin-top:8px"><b>Total ${money(o.total)}</b>${x?'':`<a href="#order-${o.id}">Details</a>`}</div>${['Placed','Processing'].includes(o.status)?`<button class="btn sm red" style="margin-top:8px" onclick="ask('Cancel order ${o.id}? A refund will be issued to your original payment method.',()=>cancelO('${o.id}'))">Cancel order</button>`:''}${o.status==='Refunded'||o.status==='Cancelled'?'<p class="mut">Refund of '+money(o.total)+' is processed within 5–7 working days.</p>':''}</div>`;
+function cancelO(id){setStatus(id,'Cancelled',1);toast('Order cancelled. Refund initiated.');route(1)}
+function vOrders(){const u=me(),l=db.orders.filter(o=>o.uid===u.id).reverse();return `<div class="wrap" style="max-width:760px"><h1>Your orders</h1>${u.notes.length?`<div class="box"><h3>Updates</h3>${u.notes.slice(0,4).map(n=>`<p style="margin:4px 0">${dt(n.t)}: ${esc(n.m)}</p>`).join('')}</div>`:''}${l.length?l.map(o=>oc(o)).join(''):'<div class="box">No orders yet. <a href="#shop">Start shopping</a>.</div>'}</div>`}
+function vOrder(id){const o=db.orders.find(x=>x.id===id),u=me();if(!o||(o.uid!==u.id&&u.role!=='admin'))return nf();return `<div class="wrap" style="max-width:640px"><h1>Order ${o.id}</h1><p>Thank you. Your order is ${o.status.toLowerCase()}.</p>${oc(o,1)}<div class="box"><b>Delivery address</b><br>${esc(o.addr.name)}, ${esc(o.addr.line)}, ${esc(o.addr.city)} ${esc(o.addr.pin)}<div class="tot"><div><span>Subtotal</span><span>${money(o.sub)}</span></div><div><span>Discount ${esc(o.coupon)}</span><span>−${money(o.disc)}</span></div><div><span>GST</span><span>${money(o.tax)}</span></div><div><span>Shipping</span><span>${money(o.ship)}</span></div></div></div><a href="#orders">All orders</a></div>`}
+/* ===== Static pages ===== */
+const PAGES={about:['About us','<p>Tamil Nadu Bazaar started in Coimbatore with a simple promise: genuine products, honest prices and fast delivery. We stock phones, laptops, accessories, bags, footwear and everyday essentials from brands we have tested ourselves.</p>'],
+contact:['Contact us',''],faq:['FAQ',[['How long does delivery take?','Most orders arrive in 4–7 working days.'],['Can I cancel an order?','Yes, until it ships. Open Orders and choose Cancel order.'],['Which payments do you accept?','Cards, UPI and cash on delivery.'],['How do I reset my password?','Choose “Forgot password?” on the log in page.']].map(([q,a])=>`<details><summary>${q}</summary><p>${a}</p></details>`).join('')],
+privacy:['Privacy policy','<p>We store your name, email, addresses and order history to run your account. Card numbers are never stored. We do not sell your data. Email us to export or delete your account.</p>'],
+terms:['Terms & conditions','<p>By placing an order you agree to provide accurate details and to pay the listed price including GST and shipping. Prices and stock can change without notice. Orders may be cancelled if an item cannot be supplied.</p>'],
+shipping:['Shipping & returns','<p>Shipping is ₹99, or free on orders above ₹1,999 after discounts. Returns are accepted within 7 days of delivery for unused items in original packaging. Refunds reach your payment method in 5–7 working days after we receive the item. Cancelled orders are refunded in full.</p>']};
+function vPage(a){const[t,b]=PAGES[a];if(a==='contact')return `<div class="wrap" style="max-width:560px"><h1>${t}</h1><div class="box"><label>Name<input id="cn1"></label><label>Email<input id="ce1" type="email"></label><label>Message<textarea id="cm" rows="4"></textarea></label><p class="err" id="cer"></p><button class="btn" onclick="sendMsg()">Send message</button></div></div>`;return `<div class="wrap" style="max-width:720px"><h1>${t}</h1>${b}</div>`}
+function sendMsg(){const n=v('cn1'),e=v('ce1'),m=v('cm'),r=x=>($('#cer').textContent=x);if(n.length<2)return r('Enter your name.');if(!okEm(e))return r('Enter a valid email.');if(m.length<10)return r('Write at least 10 characters.');db.msgs.push({n,e,m,t:Date.now()});save();toast('Message sent. We reply within 2 working days.');go('home')}
+const nf=()=>`<div class="wrap"><h1>Page not found</h1><a href="#shop">Go to the shop</a></div>`;
+/* ===== Admin ===== */
+const ST=['Placed','Processing','Shipped','Delivered','Cancelled','Refunded'];
+function setStatus(id,s,silent){const o=db.orders.find(x=>x.id===id),was=['Cancelled','Refunded'].includes(o.status);
+if(['Cancelled','Refunded'].includes(s)&&!was&&o.status!=='Delivered')o.items.forEach(i=>{const p=pr(i.id);if(p){p.stock+=i.qty;p.sold=Math.max(0,p.sold-i.qty)}});
+o.status=s;const u=db.users.find(x=>x.id===o.uid);if(u&&!silent)u.notes.unshift({t:Date.now(),m:`Order ${o.id} is now ${s}.`});save();if(!silent){toast('Order updated.');route(1)}}
+function vAdmin(){if(me().role!=='admin')return `<div class="wrap"><h1>Admins only</h1><p>Your account does not have access to this area.</p></div>`;
+const T={ov:['Overview',aOv],pr:['Products & stock',aPr],ct:['Categories',aCt],or:['Orders',aOr],cp:['Coupons',aCp],cu:['Customers',aCu]};
+return `<div class="wrap"><h1>Admin dashboard</h1><div class="tabs">${Object.entries(T).map(([k,[l]])=>`<button class="${ui.tab===k?'on':''}" onclick="ui.tab='${k}';route(1)">${l}</button>`).join('')}</div>${T[ui.tab][1]()}</div>`}
+function aOv(){const ok=db.orders.filter(o=>!['Cancelled','Refunded'].includes(o.status)),rev=ok.reduce((s,o)=>s+o.total,0),cu=db.users.filter(u=>u.role==='customer').length;
+const days=[...Array(7)].map((_,i)=>{const t=new Date();t.setHours(0,0,0,0);t.setDate(t.getDate()-6+i);return t}),dr=days.map(t=>ok.filter(o=>new Date(o.date).setHours(0,0,0,0)===+t).reduce((s,o)=>s+o.total,0)),mx=Math.max(...dr,1);
+const tp={};ok.forEach(o=>o.items.forEach(i=>tp[i.name]=(tp[i.name]||0)+i.qty));const top=Object.entries(tp).sort((a,b)=>b[1]-a[1]).slice(0,5),low=db.products.filter(p=>p.stock<=5);
+return `<div class="kpi"><div class="box">Revenue<b>${money(rev)}</b></div><div class="box">Orders<b>${db.orders.length}</b></div><div class="box">Customers<b>${cu}</b></div><div class="box">Average order<b>${money(ok.length?rev/ok.length:0)}</b></div></div>
+<div class="two"><div class="box"><h3>Revenue, last 7 days</h3><div class="bars">${dr.map((x,i)=>`<div><b>${x?money(x):''}</b><i style="height:${x/mx*80}%"></i><span>${days[i].toLocaleDateString('en-IN',{weekday:'short'})}</span></div>`).join('')}</div></div>
+<div class="box"><h3>Orders by status</h3>${ST.map(s=>`<div class="row between"><span class="badge b-${s}">${s}</span><b>${db.orders.filter(o=>o.status===s).length}</b></div>`).join('<div style="height:6px"></div>')}</div></div>
+<div class="two"><div class="box"><h3>Best sellers (report)</h3>${top.length?top.map(([n,q])=>`<div class="row between"><span>${esc(n)}</span><b>${q} sold</b></div>`).join(''):'<p class="mut">Sales will appear here after the first order.</p>'}</div><div class="box"><h3>Low stock</h3>${low.map(p=>`<div class="row between"><span>${esc(p.name)}</span><b class="low">${p.stock}</b></div>`).join('')||'<p class="mut">All items are well stocked.</p>'}</div></div>`}
+function aPr(){return `<button class="btn" onclick="pform(0)">Add product</button><div class="box tw" style="margin-top:12px"><table><tr><th>Product</th><th>Category</th><th>Price</th><th>Stock</th><th>Sold</th><th></th></tr>${db.products.map(p=>`<tr><td>${esc(p.name)}</td><td>${esc(p.cat)}</td><td>${money(p.price)}</td><td><input type="number" min="0" value="${p.stock}" aria-label="Stock for ${esc(p.name)}" onchange="setStock(${p.id},this.value)"></td><td>${p.sold}</td><td class="row"><button class="btn sm ghost" onclick="pform(${p.id})">Edit</button><button class="btn sm red" onclick="ask('Delete ${esc(p.name)}?',()=>delP(${p.id}))">Delete</button></td></tr>`).join('')}</table></div>`}
+function setStock(id,x){const n=Math.floor(+x);if(!(n>=0))return toast('Stock must be 0 or more.',1);pr(id).stock=n;save();toast('Stock updated.')}
+function pform(id){_img=id&&pr(id).img||'';const p=id?pr(id):{name:'',cat:db.cats[0],brand:'',price:'',mrp:'',stock:'',c1:'#1F2A5C',c2:'#8FA3E0',desc:'',featured:false},i=(k,l,t='text')=>`<label>${l}<input id="f_${k}" type="${t}" value="${esc(p[k])}"></label>`;
+modal(`<h2>${id?'Edit':'Add'} product</h2>${i('name','Name')}<label>Category<select id="f_cat">${db.cats.map(c=>`<option ${p.cat===c?'selected':''}>${esc(c)}</option>`).join('')}</select></label>${i('brand','Brand')}<label>Product photo (optional)<input id="f_img" type="file" accept="image/*" onchange="readImg(this)"></label><div id="pv">${p.img?`<img src="${esc(p.img)}" alt="" style="max-width:120px;border-radius:6px">`:''}</div><button class="btn sm ghost" style="margin-bottom:12px" onclick="_img='';$('#pv').innerHTML=''">Use drawn picture</button><div class="row">${i('price','Price (₹)','number')}${i('mrp','MRP (₹)','number')}${i('stock','Stock','number')}</div><div class="row">${i('c1','Colour 1','color')}${i('c2','Colour 2','color')}</div><label>Description<textarea id="f_desc" rows="3">${esc(p.desc)}</textarea></label><label class="chk"><input id="f_ft" type="checkbox" ${p.featured?'checked':''}> Featured on home page</label><p class="err" id="fe"></p><div class="row"><button class="btn" onclick="saveP(${id})">Save product</button><button class="btn ghost" onclick="closeM()">Cancel</button></div>`)}
+function saveP(id){const d={name:v('f_name'),cat:v('f_cat'),brand:v('f_brand'),img:_img,price:+v('f_price'),mrp:+v('f_mrp'),stock:Math.floor(+v('f_stock')),c1:v('f_c1'),c2:v('f_c2'),desc:v('f_desc'),featured:$('#f_ft').checked},e=m=>($('#fe').textContent=m);
+if(d.name.length<2)return e('Enter a product name.');if(!d.brand)return e('Enter a brand.');if(!(d.price>0))return e('Price must be above 0.');if(!(d.mrp>=d.price))return e('MRP must be at least the price.');if(!(d.stock>=0))return e('Stock must be 0 or more.');
+if(id)Object.assign(pr(id),d);else db.products.push({id:db.seq.p++,sold:0,created:Date.now(),...d});save();closeM();toast('Product saved.');route(1)}
+function delP(id){db.products=db.products.filter(p=>p.id!==id);save();toast('Product deleted.');route(1)}
+function aCt(){return `<div class="box"><div class="row"><input id="nc" placeholder="New category name" style="max-width:260px"><button class="btn" onclick="addCat()">Add category</button></div></div><div class="box tw"><table>${db.cats.map((c,i)=>`<tr><td><input value="${esc(c)}" aria-label="Category name" onchange="renCat(${i},this.value)"></td><td>${db.products.filter(p=>p.cat===c).length} products</td><td><button class="btn sm red" onclick="delCat(${i})">Delete</button></td></tr>`).join('')}</table></div>`}
+function addCat(){const n=v('nc');if(n.length<2||db.cats.includes(n))return toast('Enter a unique category name.',1);db.cats.push(n);save();route(1)}
+function renCat(i,x){x=x.trim();if(x.length<2||db.cats.includes(x))return(toast('Enter a unique category name.',1),route(1));db.products.forEach(p=>{if(p.cat===db.cats[i])p.cat=x});db.cats[i]=x;save();toast('Category renamed.');route(1)}
+function delCat(i){if(db.products.some(p=>p.cat===db.cats[i]))return toast('Move or delete this category’s products first.',1);db.cats.splice(i,1);save();route(1)}
+function aOr(){const l=[...db.orders].reverse();return l.length?`<div class="box tw"><table><tr><th>Order</th><th>Customer</th><th>Date</th><th>Total</th><th>Status</th></tr>${l.map(o=>{const u=db.users.find(x=>x.id===o.uid);return `<tr><td><a href="#order-${o.id}">${o.id}</a></td><td>${esc(u?.name)}</td><td>${dt(o.date)}</td><td>${money(o.total)}</td><td><select aria-label="Status for ${o.id}" onchange="setStatus('${o.id}',this.value)">${ST.map(s=>`<option ${o.status===s?'selected':''}>${s}</option>`).join('')}</select></td></tr>`}).join('')}</table></div>`:'<div class="box">No orders yet.</div>'}
+function aCp(){return `<div class="box"><h3>New coupon</h3><div class="row"><input id="kc" placeholder="CODE" style="width:120px"><select id="kt" style="width:130px"><option value="pct">Percent off</option><option value="flat">Flat ₹ off</option></select><input id="kv" type="number" placeholder="Value" style="width:100px"><input id="km" type="number" placeholder="Min order ₹" style="width:130px"><button class="btn" onclick="addCpn()">Add coupon</button></div></div><div class="box tw"><table><tr><th>Code</th><th>Offer</th><th>Min order</th><th>Used</th><th></th></tr>${db.coupons.map((c,i)=>`<tr><td>${esc(c.code)}</td><td>${c.type==='pct'?c.val+'%':money(c.val)}</td><td>${money(c.min)}</td><td>${c.used}</td><td class="row"><button class="btn sm ghost" onclick="db.coupons[${i}].on=!db.coupons[${i}].on;save();route(1)">${c.on?'Deactivate':'Activate'}</button><button class="btn sm red" onclick="db.coupons.splice(${i},1);save();route(1)">Delete</button></td></tr>`).join('')}</table></div>`}
+function addCpn(){const c=v('kc').toUpperCase(),t=v('kt'),x=+v('kv'),m=+v('km')||0;if(!/^[A-Z0-9]{3,12}$/.test(c))return toast('Code: 3–12 letters or numbers.',1);if(db.coupons.some(k=>k.code===c))return toast('That code already exists.',1);if(!(x>0)||(t==='pct'&&x>90))return toast('Enter a valid value (percent max 90).',1);db.coupons.push({code:c,type:t,val:x,min:m,on:true,used:0});save();route(1)}
+function aCu(){const cu=db.users.filter(u=>u.role==='customer');return `<div class="box tw">${cu.length?`<table><tr><th>Name</th><th>Email</th><th>Joined</th><th>Orders</th><th>Spent</th><th></th></tr>${cu.map(u=>{const o=db.orders.filter(x=>x.uid===u.id&&!['Cancelled','Refunded'].includes(x.status));return `<tr><td>${esc(u.name)}</td><td>${esc(u.email)}</td><td>${dt(u.joined)}</td><td>${o.length}</td><td>${money(o.reduce((s,x)=>s+x.total,0))}</td><td><button class="btn sm ${u.blocked?'':'ghost'}" onclick="db.users.find(x=>x.id===${u.id}).blocked=${!u.blocked};save();route(1)">${u.blocked?'Unblock':'Block'}</button></td></tr>`}).join('')}</table>`:'<p>No customers have registered yet.</p>'}</div><div class="box"><h3>Contact messages</h3>${db.msgs.length?db.msgs.map(m=>`<p><b>${esc(m.n)}</b> (${esc(m.e)}): ${esc(m.m)}</p>`).join(''):'<p class="mut">No messages.</p>'}</div>`}
+/* ===== Router ===== */
+function route(keep){closeM();const[a,...r]=(location.hash||'#home').slice(1).split('-'),b=r.join('-'),u=me();
+if(['checkout','orders','order','admin'].includes(a)&&!u){st.set('kl_next',a+(b?'-'+b:''));ui.auth='login';return go('login')}
+if(a==='login'&&u&&!keep)return go('home');
+const V={home:vHome,shop:vShop,product:vProd,cart:vCart,wishlist:vWish,checkout:vCo,orders:vOrders,order:vOrder,login:vAuth,admin:vAdmin};
+$('#app').innerHTML=V[a]?V[a](b):PAGES[a]?vPage(a):nf();hdr();if(!keep)scrollTo(0,0);document.title=(PAGES[a]?PAGES[a][0]+' – ':'')+'Tamil Nadu Bazaar'}
+addEventListener('hashchange',()=>route());route();
+</script></body></html>
